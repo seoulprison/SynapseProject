@@ -1,0 +1,20 @@
+# 코드만 관리: 기본적으로 전부 제외하고, 필요한 것만 다시 포함한다.
+/*
+
+# 프로젝트 정의·코드·설정
+!/.gitignore
+!/.clang-format
+!/.vsconfig
+!/SynapseProject.uproject
+!/Source/
+!/Config/
+
+# 문서(텍스트만, 하위 폴더의 음성 원본 등은 제외)
+!/AGENTS.md
+!/README.md
+!/Docs/
+/Docs/*
+!/Docs/*.md
+
+# 제외 대상(참고): Content, Art, ContentSource, SourceAssets,
+# Binaries, Intermediate, DerivedDataCache, Saved, IDE 생성 파일 등
